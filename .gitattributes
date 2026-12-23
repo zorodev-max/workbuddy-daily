@@ -1,0 +1,14 @@
+# 统一使用 LF，保证跨平台脚本行为及源码差异可复现。
+
+* text=auto eol=lf
+
+# 二进制资源明确声明，避免任何形式的转换（本仓库暂无，留作模板）
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+
+# 已经字节中型性很强的产物不需要参与 diff
+*.svg text eol=lf
